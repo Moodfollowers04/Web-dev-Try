@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3LSTI41 - Développement Web | Università di Corsica</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <!-- Navigation principale -->
+    <nav class="bg-[#3a3a3a] text-sm">
+        <div class="container mx-auto px-4 py-3 flex items-center">
+            <span class="uppercase font-semibold text-gray-300">Università di Corsica</span>
+            <span class="mx-4 text-gray-500">|</span>
+            <span class="uppercase font-semibold text-gray-300 mr-3">Nos Portails :</span>
+            <ul class="flex items-center space-x-6">
+                <li><a href="https://studia.universita.corsica/" class="text-white font-medium hover:text-orange-600 transition">Étudiants</a></li>
+                <li><a href="https://auth.univ-corse.fr/cas/login?id_site=&locale=fr&service=https://portailweb.universita.corsica/plugins/auth/auth_cas/auth_cas.php" class="text-white font-medium hover:text-orange-600 transition">Personnels</a></li>
+                <li><a href="https://ricerca.universita.corsica/" class="text-white font-medium hover:text-orange-600 transition">Recherche</a></li>
+                <li><a href="https://pro.universita.corsica/" class="text-white font-medium hover:text-orange-600 transition">Partenaires pro</a></li>
+                <li><a href="https://fundazione.universita.corsica/" class="text-white font-medium hover:text-orange-600 transition">Fondation</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- En-tête avec logo -->
+    <div class="bg-white shadow-md">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <img src="https://portail.universita.corsica/template/template_back_office/images/logo.png" alt="Logo Università" class="h-12">
+            <div class="text-right">
+                <h1 class="text-lg font-semibold text-[#114294]">3LSTI41-DEVELOPPEMENT-WEB-ET-SECURITE</h1>
+                <div class="text-sm text-gray-600 flex items-center justify-end gap-2">
+                    <span>Cours en ligne</span>
+                    <span id="live-clock" class="bg-black text-white px-2 py-0.5 rounded text-xs font-mono">00:00:00</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Menu de navigation secondaire -->
+    <div class="bg-white border-b border-gray-200 sticky top-0 z-10 shadow-sm">
+        <div class="container mx-auto px-4 py-3 flex items-center gap-6 overflow-x-auto">
+            <a href="bienvenu.html" class="flex items-center gap-2 bg-black text-white px-4 py-2 rounded hover:bg-gray-800 transition whitespace-nowrap">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25m18 0A2.25 2.25 0 0018.75 3H5.25A2.25 2.25 0 003 5.25m18 0V12a2.25 2.25 0 01-2.25 2.25H5.25" />
+                </svg>
+                <span class="text-sm font-medium">MES COURS EN LIGNE</span>
+            </a>
+            <a href="#" class="flex items-center gap-2 text-gray-700 hover:text-gray-900 transition whitespace-nowrap">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5">
+                    <path d="M11.47 3.84a.75.75 0 011.06 0l8.69 8.69a.75.75 0 101.06-1.06l-8.689-8.69a2.25 2.25 0 00-3.182 0l-8.69 8.69a.75.75 0 001.061 1.06l8.69-8.69z" />
+                    <path d="M12 5.432l8.159 8.159c.03.03.06.058.091.086v6.198c0 1.035-.84 1.875-1.875 1.875H15a.75.75 0 01-.75-.75v-4.5a.75.75 0 00-.75-.75h-3a.75.75 0 00-.75.75V21a.75.75 0 01-.75.75H5.625a1.875 1.875 0 01-1.875-1.875v-6.198a2.29 2.29 0 00.091-.086L12 5.43z" />
+                </svg>
+                <span class="text-sm font-medium">ACCUEIL</span>
+            </a>
+            <button class="text-sm font-medium text-gray-700 hover:text-gray-900 transition whitespace-nowrap">CONTENU</button>
+            <button class="text-sm font-medium text-gray-700 hover:text-gray-900 transition whitespace-nowrap">OUTILS</button>
+        </div>
+    </div>
+
+    <!-- Bannière du cours -->
+    <header class="bg-gradient-to-r from-[#003882] to-[#0052b4] text-white">
+        <div class="container mx-auto px-4 py-8">
+            <div class="flex items-center gap-4 mb-4">
+                <img class="bg-white rounded-full w-20 h-20 p-2 border-4 border-blue-300 shadow-lg" src="https://cours.universita.corsica/include/get_logo_cours.php?id_cours=3LSTI41" alt="Logo du cours">
+                <div>
+                    <h1 class="text-2xl font-bold uppercase mb-1">3LSTI41-DEVELOPPEMENT-WEB-ET-SECURITE</h1>
+                    <p class="text-sm text-blue-100">LICENCE 3 SCIENCES ET TECHNOLOGIES - INFORMATIQUE | FACULTÉ DES SCIENCES</p>
+                </div>
+            </div>
+            <div class="flex flex-wrap gap-3">
+                <span class="bg-white/20 px-3 py-1 rounded text-sm">ANTOINE BISGAMBIGLIA</span>
+                <span class="bg-white/20 px-3 py-1 rounded text-sm">DOMINIQUE URBANI</span>
+                <span class="bg-white/20 px-3 py-1 rounded text-sm">CHEVENSLOVE EDOUARD</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenu principal -->
+    <div class="container mx-auto px-4 py-6">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <!-- Colonne principale (2/3) -->
+            <div class="lg:col-span-2 space-y-6">
+                <!-- Notifications -->
+                <div class="bg-white rounded-lg shadow-md">
+                    <div class="px-6 py-4 border-b border-gray-200 flex justify-between items-center">
+                        <h2 class="text-lg font-semibold text-gray-800">Notifications</h2>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="w-5 h-5 text-gray-600">
+                            <path d="M224 0c-17.7 0-32 14.3-32 32l0 3.2C119 50 64 114.6 64 192l0 21.7c0 48.1-16.4 94.8-46.4 132.4L7.8 358.3C2.7 364.6 0 372.4 0 380.5 0 400.1 15.9 416 35.5 416l376.9 0c19.6 0 35.5-15.9 35.5-35.5 0-8.1-2.7-15.9-7.8-22.2l-9.8-12.2C400.4 308.5 384 261.8 384 213.7l0-21.7c0-77.4-55-142-128-156.8l0-3.2c0-17.7-14.3-32-32-32zM162 464c7.1 27.6 32.2 48 62 48s54.9-20.4 62-48l-124 0z"/>
+                        </svg>
+                    </div>
+                    <div class="p-6 space-y-4 max-h-96 overflow-y-auto">
+                        <div class="border-b border-gray-100 pb-4">
+                            <div class="flex justify-between items-start mb-2">
+                                <span class="text-sm font-medium text-gray-700">Dominique Urbani</span>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-xs text-gray-500">il y a 9 jour(s)</span>
+                                    <span class="bg-blue-100 text-blue-800 text-xs px-2 py-0.5 rounded">Non lu</span>
+                                </div>
+                            </div>
+                            <p class="text-sm text-gray-600 mb-2 flex items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z" />
+                                </svg>
+                                Un nouveau document est disponible !
+                            </p>
+                            <a href="#" class="text-[#003882] text-sm hover:underline font-medium">→ Accéder à l'outil</a>
+                        </div>
+                        <div class="border-b border-gray-100 pb-4">
+                            <div class="flex justify-between items-start mb-2">
+                                <span class="text-sm font-medium text-gray-700">Dominique Urbani</span>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-xs text-gray-500">il y a 9 jour(s)</span>
+                                    <span class="bg-blue-100 text-blue-800 text-xs px-2 py-0.5 rounded">Non lu</span>
+                                </div>
+                            </div>
+                            <p class="text-sm text-gray-600 mb-2 flex items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z" />
+                                </svg>
+                                Un nouveau document est disponible !
+                            </p>
+                            <a href="#" class="text-[#003882] text-sm hover:underline font-medium">→ Accéder à l'outil</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Annonces -->
+                <div class="bg-white rounded-lg shadow-md">
+                    <div class="px-6 py-4 border-b border-gray-200">
+                        <h2 class="text-lg font-semibold text-gray-800">Annonces</h2>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-base font-bold text-gray-900 mb-3">TP noté 2024</h3>
+                        <p class="text-gray-600 mb-4 italic">Étapes du TP ⇒ hackathon :</p>
+                        <ol class="list-decimal list-outside ml-5 text-gray-700 space-y-2 leading-relaxed">
+                            <li>Partir du fichier Excel pour faire une base de données (fichier classeur sous teams ou dans document)</li>
+                            <li>Faire un formulaire HTML qui demande le nom d'utilisateur (google suggest) et renvoie toutes les informations de l'utilisateur</li>
+                            <li>Faire une interface web pour permettre aux utilisateurs d'ajouter un mot de passe et leurs skills (langages préférés, compte Git)</li>
+                            <li>Faire une interface pour composer son équipe (requête de demande d'intégration ⇒ envoi de messages entre étudiants)</li>
+                            <li>Gérer l'activation et la désactivation des comptes pour gérer les années</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- Contenu du cours -->
+                <div class="bg-gradient-to-r from-[#003882] to-[#0052b4] rounded-lg shadow-md p-6">
+                    <h2 class="text-white text-center font-bold uppercase mb-6 tracking-wide">Contenu du cours</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <a href="#" class="bg-white rounded-lg p-5 flex flex-col items-center text-center hover:shadow-lg transition group">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-12 h-12 text-[#003882] mb-2 group-hover:scale-110 transition">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z" />
+                            </svg>
+                            <span class="text-gray-700 font-semibold text-sm uppercase mb-1">Documents</span>
+                            <span class="text-gray-400 font-bold text-2xl">46</span>
+                        </a>
+                        <a href="#" class="bg-white rounded-lg p-5 flex flex-col items-center text-center hover:shadow-lg transition group">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-12 h-12 text-[#003882] mb-2 group-hover:scale-110 transition">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" />
+                            </svg>
+                            <span class="text-gray-700 font-semibold text-sm uppercase mb-1">Travaux</span>
+                            <span class="text-gray-400 font-bold text-2xl">0</span>
+                        </a>
+                        <a href="#" class="bg-white rounded-lg p-5 flex flex-col items-center text-center hover:shadow-lg transition group">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-12 h-12 text-[#003882] mb-2 group-hover:scale-110 transition">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13.19 8.688a4.5 4.5 0 0 1 1.242 7.244l-4.5 4.5a4.5 4.5 0 0 1-6.364-6.364l1.757-1.757m13.35-.622 1.757-1.757a4.5 4.5 0 0 0-6.364-6.364l-4.5 4.5a4.5 4.5 0 0 0 1.242 7.244" />
+                            </svg>
+                            <span class="text-gray-700 font-semibold text-sm uppercase mb-1">Liens</span>
+                            <span class="text-gray-400 font-bold text-2xl">3</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar (1/3) -->
+            <aside class="space-y-6">
+                <!-- Informations du cours -->
+                <div class="bg-[#333333] text-white rounded-lg shadow-md p-6">
+                    <h3 class="text-white font-bold text-base mb-4">Cours de web :</h3>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center gap-2">
+                            <span class="text-orange-500">•</span>
+                            <span>HTML</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-orange-500">•</span>
+                            <span>CSS</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-orange-500">•</span>
+                            <span>Tailwind CSS</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-orange-500">•</span>
+                            <span>PHP</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-orange-500">•</span>
+                            <span>JavaScript</span>
+                        </li>
+                    </ul>
+                    <div class="border-t border-gray-600 pt-4">
+                        <p class="text-sm mb-2"><span class="font-bold">Contacter les enseignants :</span></p>
+                        <p class="text-sm text-gray-300 leading-relaxed">DOMINIQUE URBANI | PAUL-ANTOINE BISGAMBIGLIA | CHEVENSLOVE EDOUARD</p>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 py-6 mt-12">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-gray-600">&copy; 2025 Università di Corsica Pasquale Paoli. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="heure.js"></script>
+</body>
+</html>
+    <div class="w-full max-w-4xl flex flex-col gap-5">
+        <nav class="bg-[#3a3a3a] text-sm font-sans">
+        <div class="container mx-auto px-4 py-3 flex items-center">
+            
+            <span class="uppercase font-semibold text-gray-300">
+                Università di Corsica
+            </span>
+            
+            <span class="mx-4 text-gray-500">|</span>
+            
+            <span class="uppercase font-semibold text-gray-300 mr-3">
+                Nos Portails :
+            </span>
+            
+            <ul class="flex items-center space-x-6">
+                <li>
+                    <a href="https://studia.universita.corsica/" class="text-white font-medium hover:text-orange-600">Étudiants</a>
+                </li>
+                <li>
+                    <a href="https://auth.univ-corse.fr/cas/login?id_site=&locale=fr&service=https://portailweb.universita.corsica/plugins/auth/auth_cas/auth_cas.php" class="text-white font-medium hover:text-orange-600">Personnels</a>
+                </li>
+                <li>
+                    <a href="https://ricerca.universita.corsica/" class="text-white font-medium hover:text-orange-600">Recherche</a>
+                </li>
+                <li>
+                    <a href="https://pro.universita.corsica/" class="text-white font-medium hover:text-orange-600">Partenaires pro</a>
+                </li>
+                <li>
+                    <a href="https://fundazione.universita.corsica/" class="text-white font-medium hover:text-orange-600">Fondation</a>
+                </li>
+            </ul>
+        </div>
+        </nav>
+    
+    
+        
+    <div class="bg-white shadow-lg p-4 rounded-lg flex justify-between items-center">
+        <div>
+            <img src="https://portail.universita.corsica/template/template_back_office/images/logo.png" alt="Paoli">
+        </div>
+        <div class="text-[#114294] text-1xl font-normal">
+            <h1>
+                <span class="text-[#114294] text-1xl font-semibold">3LSTI41-DEVELOPPEMENT-WEB-ET-SECURITE (3LSTI41)</span>
+                | Cours en ligne
+                <span id="live-clock" class="bg-black text-white px-1 text-sm">00:00:00</span>
+                
+            </h1>
+        </div>
+    </div>
+    <div class="flex flex-wrap items-center gap-10">
+        
+        <a href="cours.html" class="flex items-center gap-3 bg-black text-white px-5 py-2.5 hover:bg-gray-800 transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25m18 0A2.25 2.25 0 0018.75 3H5.25A2.25 2.25 0 003 5.25m18 0V12a2.25 2.25 0 01-2.25 2.25H5.25" />
+            </svg>
+            <span class="uppercase font-medium tracking-wide text-sm">Mes cours en ligne</span>
+        </a>
+
+        <nav class="flex items-center gap-8 text-gray-900 text-sm font-medium uppercase tracking-wide">
+            
+            <a href="cours.html" class="flex items-center gap-2 hover:text-gray-600 transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5">
+                    <path d="M11.47 3.84a.75.75 0 011.06 0l8.69 8.69a.75.75 0 101.06-1.06l-8.689-8.69a2.25 2.25 0 00-3.182 0l-8.69 8.69a.75.75 0 001.061 1.06l8.69-8.69z" />
+                    <path d="M12 5.432l8.159 8.159c.03.03.06.058.091.086v6.198c0 1.035-.84 1.875-1.875 1.875H15a.75.75 0 01-.75-.75v-4.5a.75.75 0 00-.75-.75h-3a.75.75 0 00-.75.75V21a.75.75 0 01-.75.75H5.625a1.875 1.875 0 01-1.875-1.875v-6.198a2.29 2.29 0 00.091-.086L12 5.43z" />
+                </svg>
+                Accueil
+            </a>
+
+            <button class="flex items-center gap-1 hover:text-gray-600 transition-colors group">
+                Contenu
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4 group-hover:rotate-180 transition-transform">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                </svg>
+            </button>
+
+            <button class="flex items-center gap-1 hover:text-gray-600 transition-colors group">
+                Outils
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4 group-hover:rotate-180 transition-transform">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                </svg>
+            </button>
+
+            <button class="flex items-center gap-1 hover:text-gray-600 transition-colors group">
+                Et aussi
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4 group-hover:rotate-180 transition-transform">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                </svg>
+            </button>
+
+        </nav>
+    </div>
+    
+    <header class="bg-[#003882] text-white pt-8 pb-12 px-4 shadow-md">
+        <div class="max-w-7xl mx-auto flex flex-col">
+            
+            <div class="">
+                <img class="bg-white rounded-full w-20 h-20 flex items-center justify-center mb-5 border-[3px] border-blue-300 shadow-lg" src="https://cours.universita.corsica/include/get_logo_cours.php?id_cours=3LSTI41" alt="photo">
+            </div>
+
+            <h1 class="text-2xl md:text-3xl font-medium uppercase tracking-wide mb-2">
+                3LSTI41-DEVELOPPEMENT-WEB-ET-SECURITE <span class="text-base italic font-normal text-blue-200">[3LSTI41]</span>
+            </h1>
+
+            <p class="text-[11px] md:text-xs text-blue-100 uppercase mb-5 max-w-4xl leading-relaxed">
+                LICENCE-3-SCIENCES-ET-TECHNOLOGIES-P-INFORMATIQUE | FACULTE-DES-SCIENCES,-TECHNIQUES-ET-SANTE 
+                <span class="normal-case block sm:inline mt-1 sm:mt-0 text-white opacity-90">Un cours de</span>
+            </p>
+
+            <div class="">
+                <span>ANTOINE BISGAMBIGLIA</span>
+                <span>DOMINIQUE URBANI</span>
+                <span>CHEVENSLOVE EDOUARD</span>
+            </div>
+        </div>
+    </header>
+    <div class="flex justify-between gap-4">
+        <aside class="">
+                <div class="bg-[#333333] text-white p-5 rounded leading-relaxed">
+                    
+                    <div class="mb-6">
+                        <h3 class="text-white font-bold text-sm mb-3">Cours de web :</h3>
+                        <ul class="space-y-1 pl-1">
+                            <li>- HTML</li>
+                            <li>- CSS</li>
+                            <li>- Tailwind CSS</li>
+                            <li>- PHP</li>
+                            <li>- JavaScript</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        
+                        <ul class="space-y-3">
+                            <li class="flex items-start gap-2">
+                                <span class="text-white">></span>
+                                <div class="text-white">
+                                    <span class="font-bold">Contacter le(s) enseignant(s):</span>
+                                    <span class="block mt-1 text-[#d3d3d3] leading-tight">DOMINIQUE URBANI | PAUL-ANTOINE BISGAMBIGLIA | CHEVENSLOVE EDOUARD</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+            <div class=" bg-white p-5 space-y-5">
+                <div class="px-5 py-3 border-b border-gray-300 flex justify-between">
+                    <h2 class="text-lg font-semibold text-gray-700">Notifications</h2> 
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="size-6"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                        <path d="M224 0c-17.7 0-32 14.3-32 32l0 3.2C119 50 64 114.6 64 192l0 21.7c0 48.1-16.4 94.8-46.4 132.4L7.8 358.3C2.7 364.6 0 372.4 0 380.5 0 400.1 15.9 416 35.5 416l376.9 0c19.6 0 35.5-15.9 35.5-35.5 0-8.1-2.7-15.9-7.8-22.2l-9.8-12.2C400.4 308.5 384 261.8 384 213.7l0-21.7c0-77.4-55-142-128-156.8l0-3.2c0-17.7-14.3-32-32-32zM162 464c7.1 27.6 32.2 48 62 48s54.9-20.4 62-48l-124 0z"/>
+                    </svg>           
+                </div>
+                <div class="h-50 overflow-y-auto">
+                    
+                    <div class="border-b border-gray-200 pb-3">
+                        <div class="flex items-baseline gap-2 mb-1">
+                            <span class="text-xs text-gray-800 uppercase">Dominique Urbani</span>
+                            <span class="text-[10px] text-gray-400">il y a 9 jour(s)</span>
+                            <span class="text-xs text-black">Non lu</span>
+                        </div>
+                        <p class="text-black text-sm mb-1 flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-3">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z" />
+                            </svg> 
+
+                            Un nouveau document est disponible !
+                        </p>
+                        <a href="#" class="text-[#003882] text-xs hover:underline">> Accéder à l'outil</a>
+                    </div>
+                    <div class="border-b border-gray-200 pb-3">
+                        <div class="flex items-baseline gap-2 mb-1">
+                            <span class="text-xs text-gray-800 uppercase">Dominique Urbani</span>
+                            <span class="text-[10px] text-gray-400">il y a 9 jour(s)</span>
+                            <span class="text-xs text-black">Non lu</span>
+                        </div>
+                        <p class="text-black text-sm mb-1 flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-3">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z" />
+                            </svg> 
+
+                            Un nouveau document est disponible !
+                        </p>
+                        <a href="#" class="text-[#003882] text-xs hover:underline">> Accéder à l'outil</a>
+                    </div>
+                    <div class="border-b border-gray-200 pb-3">
+                        <div class="flex items-baseline gap-2 mb-1">
+                            <span class="text-xs text-gray-800 uppercase">Dominique Urbani</span>
+                            <span class="text-[10px] text-gray-400">il y a 9 jour(s)</span>
+                            <span class="text-xs text-black">Non lu</span>
+                        </div>
+                        <p class="text-black text-sm mb-1 flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-3">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z" />
+                            </svg> 
+
+                            Un nouveau document est disponible !
+                        </p>
+                        <a href="#" class="text-[#003882] text-xs hover:underline">> Accéder à l'outil</a>
+                    </div>
+                    <div class="border-b border-gray-100 pb-3 last:border-0 last:pb-0">
+                        <div class="flex items-baseline gap-2 mb-1">
+                            <span class="text-xs text-gray-800 uppercase">Dominique Urbani</span>
+                            <span class="text-[10px] text-gray-400">il y a 9 jour(s)</span>
+                            <span class="text-xs text-black">Non lu</span>
+                        </div>
+                        <p class="text-black text-sm mb-1 flex items-center gap-2"> 
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-3">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z" />
+                            </svg>                               
+                                
+                            Un nouveau document est disponible !
+                        </p>
+                        <a href="#" class="text-[#003882] text-xs hover:underline">> Accéder à l'outil</a>
+                    </div>                 
+                    
+                </div>             
+                    
+                    
+            
+            </div>
+    </div>
+    <div class="bg-white border border-gray-200 shadow rounded overflow-y-auto">
+        <div class="px-5 py-3 border-b border-gray-300 flex justify-between">
+            <h2 class="text-lg font-semibold text-gray-700">Annonces</h2>
+        </div>
+        <div class="p-6">
+            <h3 class="font-bold text-gray-900 mb-2 text-base">TP noté 2024</h3>
+            <p class="text-gray-600 mb-4 italic">Etapes du TP => hackathon :</p>
+            <ol class="list-decimal list-outside ml-4 text-gray-700 space-y-2 leading-snug">
+                <li>partir du fichier Excel pour faire une base de données (fichier classeur sous teams ou dans document)</li>
+                <li>Faire un formulaire HTML qui demande le nom d'utilisateur (google suggest) et renvoie toutes les informations de l'utilisateur</li>
+                <li>Faire une interface web pour permettre aux utilisateurs d'ajouter un mot de passe et leurs skills (langages préférés, compte Git)</li>
+                <li>Faire une interface pour composer son équipe (requête de demande d'intégration => envoie de messages entre étudiants)</li>
+                <li>gérer l'activation et la désactivation des comptes pour gérer les années</li>
+            </ol>
+        </div>
+    </div>  
+    <section class="bg-[#003882] py-12 mt-auto">
+        <div class="max-w-5xl mx-auto px-4">
+            <h2 class="text-white text-center font-bold uppercase mb-8 tracking-widest text-sm">Contenu du cours</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <a href="#" class="bg-white rounded p-4 flex items-center justify-between">
+                    <div class="flex flex-col">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-10">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z" />
+                        </svg>
+                        <span class="text-gray-700 font-medium text-sm uppercase">Documents</span>
+                    </div>
+                    <span class="text-gray-400 font-bold text-xl">46</span>
+                </a>
+
+                <a href="#" class="bg-white rounded p-4 flex items-center justify-between">
+                    <div class="flex flex-col">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-10">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" />
+                        </svg>
+                        <span class="text-gray-700 font-medium text-sm uppercase">Travaux</span>
+                    </div>
+                    <span class="text-gray-400 font-bold text-xl">0</span>
+                </a>
+
+                <a href="#" class="bg-white rounded p-4 flex items-center justify-between">
+                    <div class="flex flex-col">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-10">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13.19 8.688a4.5 4.5 0 0 1 1.242 7.244l-4.5 4.5a4.5 4.5 0 0 1-6.364-6.364l1.757-1.757m13.35-.622 1.757-1.757a4.5 4.5 0 0 0-6.364-6.364l-4.5 4.5a4.5 4.5 0 0 0 1.242 7.244" />
+                        </svg>
+                        <span class="text-gray-700 font-medium text-sm uppercase">Liens</span>
+                    </div>
+                    <span class="text-gray-400 font-bold text-xl"></span>
+                </a>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-white py-8 border-t border-gray-300">
+        <div class="text-center">
+            <p class="font-bold text-black text-2xl uppercase">Paramètres du cours</p>
+        </div>
+    </footer>
+
+    
+
+    
+
+
+    <script src="heure.js"></script>
+    
+    
+    
+    </div>
+    
+    
+</body>
+</html>
